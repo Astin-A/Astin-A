@@ -1,5 +1,10 @@
 # 💫 About Me:
-🔭 Senior Game Developer. 10+ years across engine programming, art direction, and game design. Currently on Control 2, Project Code Confinement, and other NDA projects.<br><br>
+🔭 Senior Game Developer. 10+ years across engine programming, art direction, and game design. Currently on MTF 1, Project Code Golden, and other NDA projects.<br><br>
+
+🏢 Founder of **Chogan Studios**.<br><br>
+🎮 Game Developer at **Remedy Entertainment** & **Guerrilla Games**.<br><br>
+🛠️ Technical Consultant for **Kojima Productions**, **Digital Extremes**, and other Game studios.<br><br>
+
 💬 Ask me about engine architecture, rendering pipelines, art direction workflows, or security hardening.<br><br>
 ⚡ Picked up a few awards along the way—Best Art Director among them.
 
